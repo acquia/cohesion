@@ -55,7 +55,7 @@
     "mocha-sonarqube-reporter": "^1.0.2",
     "nyc": "^18.0.0",
     "postcss": "^8.5.32",
-    "sass": "^1.108.1",
+    "sass": "^1.108.2",
     "stylelint": "^17.16.0",
     "stylelint-config-recommended": "^18.0.0",
     "stylelint-config-recommended-scss": "^17.0.1",
